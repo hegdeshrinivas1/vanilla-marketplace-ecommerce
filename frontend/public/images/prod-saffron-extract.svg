@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Amber dropper bottle of saffron and cardamom liquid spice extract">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="60%">
+      <stop offset="0%" stop-color="#fcfaf6"/>
+      <stop offset="100%" stop-color="#f3ede1"/>
+    </radialGradient>
+    <linearGradient id="amberGlass" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8b3b09"/>
+      <stop offset="28%" stop-color="#c96b14"/>
+      <stop offset="55%" stop-color="#df8d22"/>
+      <stop offset="82%" stop-color="#9e4309"/>
+      <stop offset="100%" stop-color="#612505"/>
+    </linearGradient>
+    <linearGradient id="glassHighlight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="capDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#191919"/>
+      <stop offset="35%" stop-color="#363636"/>
+      <stop offset="100%" stop-color="#141414"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="650" rx="190" ry="26" fill="#d9ceb8" opacity="0.55"/>
+
+  <!-- Dropper bulb and ribbed collar -->
+  <path d="M372 195 C372 145, 428 145, 428 195 L428 242 L372 242 Z" fill="url(#capDark)"/>
+  <rect x="348" y="236" width="104" height="54" rx="7" fill="url(#capDark)"/>
+  <rect x="358" y="290" width="84" height="16" rx="4" fill="#2a241f"/>
+
+  <!-- Bottle neck and shoulders -->
+  <path d="M358 306 L442 306 L442 332 C474 352, 492 378, 492 414 L492 612 C492 634, 476 648, 452 648 L348 648 C324 648, 308 634, 308 612 L308 414 C308 378, 326 352, 358 332 Z" fill="url(#amberGlass)"/>
+  <!-- Glass vertical highlight -->
+  <rect x="328" y="395" width="24" height="225" rx="12" fill="url(#glassHighlight)"/>
+
+  <!-- Minimalist cream kraft apothecary label -->
+  <rect x="310" y="425" width="180" height="164" fill="#faf6ee" opacity="0.96"/>
+  <rect x="320" y="435" width="160" height="144" fill="none" stroke="#c8922f" stroke-width="1.5"/>
+  <text x="400" y="476" text-anchor="middle" font-family="Georgia, serif" font-size="13" letter-spacing="2.5" fill="#7c5618">VANILLA MARKETPLACE</text>
+  <text x="400" y="510" text-anchor="middle" font-family="Georgia, serif" font-size="23" font-weight="bold" fill="#1e1a15">SPICE EXTRACT</text>
+  <line x1="360" y1="528" x2="440" y2="528" stroke="#c8922f" stroke-width="1.2"/>
+  <text x="400" y="553" text-anchor="middle" font-family="sans-serif" font-size="12" letter-spacing="2" fill="#5e5346">PURE BOTANICAL INFUSION</text>
+
+  <!-- Crimson saffron stigmas -->
+  <g stroke="#a61e22" stroke-linecap="round" fill="none">
+    <path d="M498 632 C535 612, 575 628, 608 604" stroke-width="4"/>
+    <path d="M510 644 C550 626, 580 652, 622 624" stroke-width="3.6"/>
+    <path d="M526 654 C560 644, 594 664, 628 646" stroke-width="3.2"/>
+    <path d="M486 648 C525 654, 558 638, 592 652" stroke-width="3.5"/>
+  </g>
+  <!-- Green cardamom pods -->
+  <g transform="translate(230,625) rotate(-22)">
+    <ellipse cx="0" cy="0" rx="28" ry="15" fill="#729457"/>
+    <path d="M-26 0 Q0 -8 26 0" stroke="#4f6c39" stroke-width="2" fill="none"/>
+    <path d="M-26 0 Q0 8 26 0" stroke="#8fb170" stroke-width="1.5" fill="none"/>
+  </g>
+  <g transform="translate(278,645) rotate(14)">
+    <ellipse cx="0" cy="0" rx="26" ry="14" fill="#638449"/>
+    <path d="M-24 0 Q0 -7 24 0" stroke="#425c2f" stroke-width="2" fill="none"/>
+  </g>
+</svg>
