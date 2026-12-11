@@ -247,3 +247,23 @@ def test_chatbot_concierge_and_ice_cream_recipes(client: TestClient):
     res_ship = client.post("/api/chat", json={"message": "What is the free shipping threshold?"})
     assert res_ship.status_code == 200
     assert str(settings.free_shipping_threshold) in res_ship.json()["reply"]
+
+
+def test_unified_spa_serving_and_api_404(client: TestClient):
+    from app.main import FRONTEND_DIST
+
+    bad_api = client.get("/api/does-not-exist")
+    assert bad_api.status_code == 404
+
+    if (FRONTEND_DIST / "index.html").is_file():
+        home = client.get("/")
+        assert home.status_code == 200
+        assert "text/html" in home.headers["content-type"]
+
+        spa_route = client.get("/recipes")
+        assert spa_route.status_code == 200
+        assert "text/html" in spa_route.headers["content-type"]
+
+        img = client.get("/images/ice-cream-vanilla-bean.jpg")
+        assert img.status_code == 200
+        assert img.headers["content-type"].startswith("image/")

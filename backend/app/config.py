@@ -26,6 +26,7 @@ class Settings(BaseSettings):
         "http://localhost:4173",
         "http://127.0.0.1:4173",
     ]
+    cors_origin_regex: str | None = r"https://.*\.(onrender\.com|netlify\.app)"
 
     # Single source of truth for store copy & shipping rules (digital project, no phone/address)
     store_name: str = "Vanilla Marketplace"

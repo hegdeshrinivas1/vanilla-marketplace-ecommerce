@@ -1,5 +1,6 @@
 const SESSION_STORAGE_KEY = 'vv_cart_session_id';
 const TOKEN_STORAGE_KEY = 'vv_auth_token';
+const API_BASE_URL = (import.meta.env.VITE_API_URL || '').replace(/\/+$/, '');
 
 export function getCartSessionId() {
   let sessionId = localStorage.getItem(SESSION_STORAGE_KEY);
@@ -31,7 +32,8 @@ async function request(path, options = {}) {
     ...(options.headers || {}),
   };
 
-  const response = await fetch(path, {
+  const targetUrl = path.startsWith('http') ? path : `${API_BASE_URL}${path}`;
+  const response = await fetch(targetUrl, {
     ...options,
     headers,
   });
@@ -46,7 +48,9 @@ async function request(path, options = {}) {
       ? data.detail.map((e) => e.msg).join(', ')
       : data.detail ||
         (response.status >= 500
-          ? 'Cannot reach FastAPI backend on port 8000.'
+          ? API_BASE_URL
+            ? 'Cannot reach storefront API server.'
+            : 'Cannot reach FastAPI backend on port 8000.'
           : 'Something went wrong. Please try again.');
     throw new Error(detail);
   }
